@@ -1,17 +1,73 @@
-# course_php
+📒 Notes App – Flutter + PHP & MySQL
 
-A new Flutter project.
+A full-stack Notes Application built using Flutter for the frontend and PHP + MySQL for the backend.
+This project demonstrates how to connect a Flutter mobile application to a custom REST API and perform full CRUD operations.
 
-## Getting Started
+🚀 Overview
 
-This project is a starting point for a Flutter application.
+This project showcases:
 
-A few resources to get you started if this is your first Flutter project:
+Building a Flutter mobile application
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Creating a RESTful API using PHP
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-"# Notes" 
+Connecting Flutter to a remote MySQL database
+
+Performing CRUD operations (Create, Read, Update, Delete)
+
+Handling HTTP requests and JSON responses
+
+Structuring a clean and maintainable Flutter project
+
+🛠️ Tech Stack
+🔹 Frontend
+
+Flutter
+
+Dart
+
+HTTP package
+
+🔹 Backend
+
+PHP
+
+MySQL
+
+REST API
+
+JSON
+
+📂 Project Structure
+lib/
+│
+├── components/        # Reusable widgets
+├── screens/           # Application screens
+├── constant/          # API links & constants
+├── main.dart          # Application entry point
+
+✨ Features
+
+✅ Add new notes
+
+✅ View all notes
+
+✅ Update existing notes
+
+✅ Delete notes
+
+✅ Connected to MySQL database via PHP API
+
+🔐 Future Improvements
+
+Add Authentication (Login & Registration)
+
+Implement State Management (Bloc / Provider)
+
+Add image upload support
+
+Deploy backend to a live server
+
+👨‍💻 Author
+
+Abdulteef Rashid
